@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Moonlight 2026 logo" width="96"></p>
 <h1 align="center">Moonlight 2026</h1>
 <p align="center">Free open source game streaming client for Windows, streaming your PC or host at up to 4K HDR with low latency</p>
+<p align="center"><b>Moonlight 2026 6.2.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-6.2.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_moonlight-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -19,35 +22,35 @@ This repository covers the Windows edition of 6.2.0: the host list and stream se
 
 ## Screenshots
 
-![Moonlight 2026 desktop window with the list of paired game streaming hosts on Windows](screenshots/moonlight_2026_pcs.png)
+![Moonlight 2026 desktop window with the list of paired game streaming hosts on Windows](screenshots/moonlight-2026-1.png)
 
-![Moonlight 2026 stream settings showing resolution, frame rate, bitrate and audio options](screenshots/moonlight_2026_settings.png)
+![Moonlight 2026 stream settings showing resolution, frame rate, bitrate and audio options](screenshots/moonlight-2026-2.png)
 
 <p align="center">
   <a href="https://software-expert.cc/download_moonlight-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Hardware decoding on Windows:** Video is decoded by the GPU through D3D11VA, DXVA2 or CUDA, keeping the CPU free. H.264, HEVC and AV1 streams are supported; AV1 needs Sunshine and a host GPU that can encode it.
-
 - **HDR and high frame rates:** Streams at 1080p, 1440p or 4K with frame rates up to 120 FPS and bitrates you control from 1 to 200 Mbps. Version 6.2.0 adds VRR support on Nvidia cards through the D3D11 renderer.
-
 - **YUV 4:4:4 and 7.1 surround sound:** With Sunshine as the host, Moonlight can request chroma subsampling 4:4:4 for sharp desktop text and stream 7.1 channel audio.
-
 - **Gamepads and keyboard control:** Up to 16 players with XInput controllers, force feedback and motion sensors. DualSense adaptive triggers are supported in 6.2.0, and pointer capture can be toggled with a hotkey.
-
 - **Cursor and keyboard grab:** In full screen and single display borderless mode the cursor stays inside the video area. In windowed mode it is no longer captured by default; click the stream or press Ctrl+Alt+Shift+Z to capture it.
-
 - **Host discovery and pairing:** Hosts on the local network appear automatically. Pairing uses a four digit PIN shown by Sunshine and typed into Moonlight; the paired certificate is then reused on every launch.
-
 - **Per-host settings and overlays:** Resolution, FPS, bitrate, display mode, V-Sync and frame pacing are stored per host. A statistics overlay shows latency, dropped frames and throughput during play.
-
 - **Client identifiers and extensions:** 6.2.0 sends a client identifier to the host so Sunshine can manage sessions per device, and adds options for pre-launch warnings and system keyboard grab toggling.
-
 - **Open source under GPL-3.0:** Source code is published on GitHub, releases are tagged with checksums, and the same codebase builds the Windows, macOS, Linux and Steam Link clients.
 
-## How it works
+## What's new in 6.2.0
+
+- **Hardware decoding on Windows**
+- **HDR and high frame rates**
+- **YUV 4:4:4 and 7.1 surround sound**
+- **Gamepads and keyboard control**
+
+## How to install
 
 1. Press the download button on this page and save the Moonlight 6.2.0 Windows installer or portable zip from the landing page. The installer is universal for x64 and ARM64.
 2. Install Sunshine on the PC that will run the games, or use NVIDIA GameStream on an older supported GeForce card, and make sure the host is on the same network.
@@ -126,6 +129,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_moonlight-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
