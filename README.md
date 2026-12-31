@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_moonlight-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_moonlight-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Moonlight 2026 is the 6.2.0 release of the open source game streaming client from the Moonlight project, published on 4 October 2026. It runs on the computer you want to play on and connects over the local network or internet to a host PC running Sunshine (or the older NVIDIA GameStream service). The host renders the game, Moonlight shows the video and sends keyboard, mouse and gamepad input back, and the delay stays low enough for action games.
@@ -27,7 +27,7 @@ This repository covers the Windows edition of 6.2.0: the host list and stream se
 ![Moonlight 2026 stream settings showing resolution, frame rate, bitrate and audio options](screenshots/moonlight-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_moonlight-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_moonlight-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -127,7 +127,7 @@ Use the download button on this page. It opens the Moonlight 2026 6.2.0 guide fo
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_moonlight-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_moonlight-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
