@@ -1,5 +1,5 @@
-#ifndef PL_THREADS_H
-#define PL_THREADS_H
+#ifndef PL_CONFIG_H
+#define PL_CONFIG_H
 
 #include <stdint.h>
 #include <stddef.h>

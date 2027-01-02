@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct strings_state {
+struct http_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int strings_init(struct strings_state *st)
+int http_init(struct http_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int strings_init(struct strings_state *st)
     return 0;
 }
 
-int strings_run(struct strings_state *st, const void *data, unsigned int len)
+int http_run(struct http_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int strings_run(struct strings_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 1024 */
+/* build 1429 */

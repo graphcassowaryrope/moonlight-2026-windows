@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct output_state {
+struct sha1_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int output_init(struct output_state *st)
+int sha1_init(struct sha1_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int output_init(struct output_state *st)
     return 0;
 }
 
-int output_run(struct output_state *st, const void *data, unsigned int len)
+int sha1_run(struct sha1_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int output_run(struct output_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 6737 */
+/* build 6018 */

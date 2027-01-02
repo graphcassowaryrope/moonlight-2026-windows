@@ -27,4 +27,4 @@ int getdelim_run(struct getdelim_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 4431 */
+/* build 589 */
